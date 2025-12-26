@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ultimate Recipe App</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<header>
+  <h1>🍴 Ultimate Recipe App</h1>
+  <input type="text" id="search" placeholder="Search recipes or ingredients..." />
+
+  <div class="controls">
+    <select id="categoryFilter">
+      <option value="">All Categories</option>
+    </select>
+    <button id="darkModeToggle">🌙 Dark Mode</button>
+  </div>
+</header>
+
+<main>
+  <div class="recipes" id="recipeContainer"></div>
+
+  <section id="favoritesSection">
+    <h2>⭐ Favorites</h2>
+    <div class="recipes" id="favoritesContainer"></div>
+  </section>
+</main>
+
+<footer>
+  <p>Educational Project • Data from TheMealDB API</p>
+  <a href="privacy.html">Privacy Policy</a>
+</footer>
+
+<!-- Modal -->
+<div id="recipeModal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2 id="modalTitle"></h2>
+    <img id="modalImg" alt="Recipe image"/>
+    <h3>Ingredients</h3>
+    <ul id="ingredients"></ul>
+    <h3>Instructions</h3>
+    <p id="instructions"></p>
+    <iframe
+      id="video"
+      sandbox="allow-scripts allow-same-origin"
+      allowfullscreen>
+    </iframe>
+    <button id="favoriteBtn">❤️ Add to Favorites</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+<a href="privacy.html">Privacy Policy</a>
+
+</body>
+</html>
